@@ -6,7 +6,6 @@ public class Student
     private String group;
     private List<Book> books;
 
-    // констуркторы
     public Student()
     {
     }
